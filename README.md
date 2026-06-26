@@ -47,6 +47,11 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
+## Upgrading from 0.1.x
+
+New in the **0.2.0** release line. Wire with `cel-memory` 0.2 and see the
+**[0.2 migration guide](https://github.com/dimpagk92/cellar/blob/sync/main-from-private-2026-06-10/docs/migration-0.2.md)** for env vars and provider selection.
+
 ## License
 
 Apache-2.0 — see [LICENSE-APACHE](LICENSE-APACHE).
